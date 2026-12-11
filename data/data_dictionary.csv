@@ -1,0 +1,52 @@
+dataset,column_name,data_type,business_definition,example_value
+sell_out_daily.csv,record_id,string,ID unik transaksi sell-out harian per outlet-brand.,SO-000001
+sell_out_daily.csv,date,date (YYYY-MM-DD),Tanggal transaksi penjualan ke konsumen akhir.,2026-09-15
+sell_out_daily.csv,outlet_id,string (FK),Kode referensi outlet pada outlets_master.csv.,OUT-0126
+sell_out_daily.csv,region,string,Nama wilayah/district fiktif tempat outlet beroperasi.,Metro Selatan
+sell_out_daily.csv,brand,string,"Nama brand fiktif (Brand Alpha, Beta, Gamma).",Brand Alpha
+sell_out_daily.csv,units_sold,integer,Jumlah unit terjual ke konsumen akhir (sell-out).,64
+sell_out_daily.csv,revenue_idr,integer (IDR),Nilai penjualan kotor dalam Rupiah (units_sold × harga unit).,2304000
+sell_out_daily.csv,promo_flag,boolean (0/1),Penanda apakah transaksi berlangsung saat periode promo (1=ya).,1
+sales_targets.csv,month,string (YYYY-MM),Bulan periode target penjualan.,2026-09
+sales_targets.csv,region,string,Wilayah fiktif pemilik target.,Metro Utara
+sales_targets.csv,brand,string,Brand fiktif pemilik target.,Brand Beta
+sales_targets.csv,target_units,integer,Target volume sell-out bulanan dalam satuan unit.,2850
+sales_targets.csv,target_revenue_idr,integer (IDR),Target pendapatan bulanan dalam Rupiah.,88350000
+consumer_survey.csv,response_id,string,ID unik responden survei konsumen dewasa (18+).,SRV-00421
+consumer_survey.csv,survey_month,string (YYYY-MM),Bulan pelaksanaan gelombang survei.,2026-08
+consumer_survey.csv,region,string,Wilayah domisili responden.,Dataran Tinggi
+consumer_survey.csv,age_group,category (18+),"Kelompok usia dewasa (18-24, 25-34, 35-44, 45+).",25-34
+consumer_survey.csv,brand,string,Brand fiktif yang dievaluasi responden.,Brand Alpha
+consumer_survey.csv,aware,boolean (0/1),Responden mengenal brand secara spontan/terbantu.,1
+consumer_survey.csv,consider,boolean (0/1),Responden mempertimbangkan brand sebagai pilihan.,1
+consumer_survey.csv,prefer,boolean (0/1),Brand menjadi pilihan utama responden.,0
+consumer_survey.csv,nps_score,integer (0-10),"Skor kemungkinan merekomendasikan (9-10 Promoter, 0-6 Detractor).",9
+consumer_survey.csv,switching_barrier,string,Hambatan utama perpindahan konsumen dewasa.,Harga
+distribution_stock.csv,month,string (YYYY-MM),Bulan audit distribusi dan stok.,2026-09
+distribution_stock.csv,region,string,Wilayah distribusi.,Metro Barat
+distribution_stock.csv,brand,string,Brand fiktif yang diaudit.,Brand Alpha
+distribution_stock.csv,channel,string,Kanal distribusi (Modern Chain / General Retail).,Modern Chain
+distribution_stock.csv,sell_in_units,integer,Volume pengiriman dari perusahaan/distributor ke ritel (sell-in).,1420
+distribution_stock.csv,sell_out_units,integer,Volume terjual dari ritel ke konsumen akhir (sell-out).,1180
+distribution_stock.csv,ending_stock_units,integer,Sisa stok akhir bulan di kanal distribusi.,560
+distribution_stock.csv,oos_rate_pct,float (%),Persentase outlet audit yang mengalami kehabisan stok (Out-of-Stock).,4.2
+distribution_stock.csv,numeric_dist_pct,float (%),Persentase outlet di semesta pasar yang menyediakan brand ini.,78.4
+outlets_master.csv,outlet_id,string (PK),ID unik master outlet (~500 outlet fiktif).,OUT-0001
+outlets_master.csv,outlet_name,string,Nama outlet fiktif.,Modern Pratama 001
+outlets_master.csv,region,string,Region tempat outlet berada.,Metro Utara
+outlets_master.csv,channel,string,Kategori kanal ritel generik.,Modern Chain
+outlets_master.csv,tier,string,"Klasifikasi ukuran outlet (Tier 1, Tier 2, Tier 3).",Tier 1
+outlets_master.csv,active_flag,boolean (0/1),Status keaktifan outlet pada periode audit.,1
+biweekly_portfolio.csv,period_code,string,Kode periode 2 mingguan (BW-01 s.d. BW-26).,BW-18
+biweekly_portfolio.csv,district,string,District pemantauan portofolio.,Metro Selatan
+biweekly_portfolio.csv,brand,string,Brand fiktif atau Competitor X/Y.,Competitor X
+biweekly_portfolio.csv,market_share_pct,float (%),Pangsa volume brand terhadap total kategori di district tersebut.,25.4
+biweekly_portfolio.csv,price_index,float (idx),Indeks harga relatif terhadap rata-rata kategori (100 = paritas).,104.2
+activations.csv,activation_id,string (PK),ID unik proyek aktivasi simulasi.,ACT-012
+activations.csv,reach,integer,Estimasi jumlah audiens dewasa (18+) yang dijangkau.,148000
+activations.csv,engagements,integer,Jumlah interaksi aktif pada aktivasi.,12400
+activations.csv,amplifications,integer,Jumlah share/repost/amplifikasi lanjutan.,2980
+activations.csv,promoters,integer,Jumlah responden survei skor 9–10 (untuk kalkulasi NPS nyata).,124
+digital_performance.csv,platform,string,"Kanal digital (Social, CRM, E-Commerce).",E-Commerce
+digital_performance.csv,conversions,integer,Jumlah konversi/transaksi terukur pada bulan tersebut.,1840
+digital_performance.csv,aov_idr,integer (IDR),Average Order Value dalam Rupiah.,210000
